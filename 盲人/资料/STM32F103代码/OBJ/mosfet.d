@@ -1,0 +1,16 @@
+..\obj\mosfet.o: ..\MyCode\MOSFET\MOSFET.c
+..\obj\mosfet.o: ..\MyCode\MOSFET\MOSFET.h
+..\obj\mosfet.o: ..\SYSTEM\sys\sys.h
+..\obj\mosfet.o: ..\USER\stm32f10x.h
+..\obj\mosfet.o: ..\CORE\core_cm3.h
+..\obj\mosfet.o: F:\2.develop\MDK5\ARM\ARMCC\Bin\..\include\stdint.h
+..\obj\mosfet.o: ..\USER\system_stm32f10x.h
+..\obj\mosfet.o: ..\USER\stm32f10x_conf.h
+..\obj\mosfet.o: ..\STM32_FWLIB\inc\stm32f10x_bkp.h
+..\obj\mosfet.o: ..\USER\stm32f10x.h
+..\obj\mosfet.o: ..\STM32_FWLIB\inc\stm32f10x_gpio.h
+..\obj\mosfet.o: ..\STM32_FWLIB\inc\stm32f10x_pwr.h
+..\obj\mosfet.o: ..\STM32_FWLIB\inc\stm32f10x_rcc.h
+..\obj\mosfet.o: ..\STM32_FWLIB\inc\stm32f10x_rtc.h
+..\obj\mosfet.o: ..\STM32_FWLIB\inc\stm32f10x_usart.h
+..\obj\mosfet.o: ..\STM32_FWLIB\inc\misc.h

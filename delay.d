@@ -1,0 +1,17 @@
+.\delay.o: tools\delay.c
+.\delay.o: tools\delay.h
+.\delay.o: D:\develop\it\keil55\keil\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h
+.\delay.o: .\RTE\_Target_1\RTE_Components.h
+.\delay.o: D:\develop\it\keil55\keil\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include\core_cm3.h
+.\delay.o: D:\develop\it\keil55\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\delay.o: D:\develop\it\keil55\keil\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include\core_cmInstr.h
+.\delay.o: D:\develop\it\keil55\keil\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include\cmsis_armcc.h
+.\delay.o: D:\develop\it\keil55\keil\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include\core_cmFunc.h
+.\delay.o: D:\develop\it\keil55\keil\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\system_stm32f10x.h
+.\delay.o: .\RTE\Device\STM32F103C8\stm32f10x_conf.h
+.\delay.o: D:\develop\it\keil55\keil\ARM\Pack\Keil\STM32F1xx_DFP\2.4.1\Device\StdPeriph_Driver\inc\stm32f10x_gpio.h
+.\delay.o: D:\develop\it\keil55\keil\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h
+.\delay.o: D:\develop\it\keil55\keil\ARM\Pack\Keil\STM32F1xx_DFP\2.4.1\Device\StdPeriph_Driver\inc\stm32f10x_i2c.h
+.\delay.o: D:\develop\it\keil55\keil\ARM\Pack\Keil\STM32F1xx_DFP\2.4.1\Device\StdPeriph_Driver\inc\stm32f10x_rcc.h
+.\delay.o: D:\develop\it\keil55\keil\ARM\Pack\Keil\STM32F1xx_DFP\2.4.1\Device\StdPeriph_Driver\inc\stm32f10x_usart.h
+.\delay.o: D:\develop\it\keil55\keil\ARM\Pack\Keil\STM32F1xx_DFP\2.4.1\Device\StdPeriph_Driver\inc\misc.h
