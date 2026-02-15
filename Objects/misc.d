@@ -1,0 +1,17 @@
+.\objects\misc.o: FWLIB\src\misc.c
+.\objects\misc.o: .\FWLIB\inc\misc.h
+.\objects\misc.o: D:\develop\it\keil55\keil\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h
+.\objects\misc.o: D:\develop\it\keil55\keil\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include\core_cm3.h
+.\objects\misc.o: D:\develop\it\keil55\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\misc.o: D:\develop\it\keil55\keil\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include\core_cmInstr.h
+.\objects\misc.o: D:\develop\it\keil55\keil\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include\cmsis_armcc.h
+.\objects\misc.o: D:\develop\it\keil55\keil\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include\core_cmFunc.h
+.\objects\misc.o: D:\develop\it\keil55\keil\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\system_stm32f10x.h
+.\objects\misc.o: .\USER\stm32f10x_conf.h
+.\objects\misc.o: .\FWLIB\inc\stm32f10x_gpio.h
+.\objects\misc.o: D:\develop\it\keil55\keil\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h
+.\objects\misc.o: .\FWLIB\inc\stm32f10x_rcc.h
+.\objects\misc.o: .\FWLIB\inc\stm32f10x_adc.h
+.\objects\misc.o: .\FWLIB\inc\stm32f10x_tim.h
+.\objects\misc.o: .\FWLIB\inc\stm32f10x_usart.h
+.\objects\misc.o: .\FWLIB\inc\misc.h

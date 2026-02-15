@@ -1,0 +1,17 @@
+.\objects\kettle_hardware.o: HARDWARE\kettle_hardware.c
+.\objects\kettle_hardware.o: HARDWARE\kettle_hardware.h
+.\objects\kettle_hardware.o: D:\develop\it\keil55\keil\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h
+.\objects\kettle_hardware.o: D:\develop\it\keil55\keil\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include\core_cm3.h
+.\objects\kettle_hardware.o: D:\develop\it\keil55\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\kettle_hardware.o: D:\develop\it\keil55\keil\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include\core_cmInstr.h
+.\objects\kettle_hardware.o: D:\develop\it\keil55\keil\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include\cmsis_armcc.h
+.\objects\kettle_hardware.o: D:\develop\it\keil55\keil\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include\core_cmFunc.h
+.\objects\kettle_hardware.o: D:\develop\it\keil55\keil\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\system_stm32f10x.h
+.\objects\kettle_hardware.o: .\USER\stm32f10x_conf.h
+.\objects\kettle_hardware.o: .\FWLIB\inc\stm32f10x_gpio.h
+.\objects\kettle_hardware.o: D:\develop\it\keil55\keil\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h
+.\objects\kettle_hardware.o: .\FWLIB\inc\stm32f10x_rcc.h
+.\objects\kettle_hardware.o: .\FWLIB\inc\stm32f10x_adc.h
+.\objects\kettle_hardware.o: .\FWLIB\inc\stm32f10x_tim.h
+.\objects\kettle_hardware.o: .\FWLIB\inc\stm32f10x_usart.h
+.\objects\kettle_hardware.o: .\FWLIB\inc\misc.h
