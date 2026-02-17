@@ -18,3 +18,4 @@
 .\objects\stm32f10x_it.o: .\HARDWARE\key.h
 .\objects\stm32f10x_it.o: .\SYSTEM\usart.h
 .\objects\stm32f10x_it.o: D:\develop\it\keil55\keil\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\stm32f10x_it.o: .\SYSTEM\delay.h

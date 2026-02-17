@@ -10,7 +10,10 @@ int fputc(int ch, FILE *f) {
     return ch;
 }
 
-
+// --- 新增：定义 USART1 (WiFi) 的全局缓冲区变量 ---
+volatile u8  USART1_RxBuffer[RX1_BUFFER_SIZE];
+volatile u16 USART1_RxCounter = 0;
+volatile u8  USART1_ReceiveOK = 0; // 0:未接收完, 1:接收到一帧数据
 // --- 串口2 缓冲区定义 ---
 volatile u8 USART2_RxBuffer[RX2_BUFFER_SIZE];
 volatile u8 USART2_RxCounter = 0;
@@ -85,7 +88,7 @@ void USART1_Init(u32 bound)
 
 void USART2_Init(u32 bound) {
      GPIO_InitTypeDef GPIO_InitStructure;
-	USART_InitTypeDef USART_InitStructure;
+		USART_InitTypeDef USART_InitStructure;
     NVIC_InitTypeDef NVIC_InitStructure;
 
     // 1. 开启所有需要的时钟
@@ -104,11 +107,11 @@ void USART2_Init(u32 bound) {
     GPIO_Init(GPIOA, &GPIO_InitStructure);
 	// 4. 配置 USART2 外设 (不变)
     USART_InitStructure.USART_BaudRate = bound;
-	USART_InitStructure.USART_WordLength = USART_WordLength_8b;
-	USART_InitStructure.USART_StopBits = USART_StopBits_1;
-	USART_InitStructure.USART_Parity = USART_Parity_No;
-	USART_InitStructure.USART_HardwareFlowControl = USART_HardwareFlowControl_None;
-	USART_InitStructure.USART_Mode = USART_Mode_Rx | USART_Mode_Tx;
+		USART_InitStructure.USART_WordLength = USART_WordLength_8b;
+		USART_InitStructure.USART_StopBits = USART_StopBits_1;
+		USART_InitStructure.USART_Parity = USART_Parity_No;
+		USART_InitStructure.USART_HardwareFlowControl = USART_HardwareFlowControl_None;
+		USART_InitStructure.USART_Mode = USART_Mode_Rx | USART_Mode_Tx;
     USART_Init(USART2, &USART_InitStructure);
     USART_ITConfig(USART2, USART_IT_RXNE, ENABLE);
 	

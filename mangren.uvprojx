@@ -594,6 +594,26 @@
               <FileType>5</FileType>
               <FilePath>.\HARDWARE\key.h</FilePath>
             </File>
+            <File>
+              <FileName>esp8266.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\HARDWARE\esp8266.c</FilePath>
+            </File>
+            <File>
+              <FileName>esp8266.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\HARDWARE\esp8266.h</FilePath>
+            </File>
+            <File>
+              <FileName>onenet.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\HARDWARE\onenet.c</FilePath>
+            </File>
+            <File>
+              <FileName>onenet.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\HARDWARE\onenet.h</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>

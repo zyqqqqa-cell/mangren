@@ -23,3 +23,6 @@
 .\objects\main.o: .\HARDWARE\ds18b20.h
 .\objects\main.o: .\HARDWARE\hcsr04.h
 .\objects\main.o: .\HARDWARE\key.h
+.\objects\main.o: .\HARDWARE\esp8266.h
+.\objects\main.o: D:\develop\it\keil55\keil\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\main.o: .\HARDWARE\onenet.h

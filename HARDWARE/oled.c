@@ -171,7 +171,10 @@ void OLED_ClearPoint(u8 x,u8 y)
 void OLED_DrawLine(u8 x1,u8 y1,u8 x2,u8 y2)
 {
 	u8 i,k,k1,k2,y0;
-	if((x1<0)||(x2>128)||(y1<0)||(y2>64)||(x1>x2)||(y1>y2))return;
+	
+	if((x1<0)||(x2>128)||(y1<0)||(y2>64)||(x1>x2)||(y1>y2))
+		return;
+	
 	if(x1==x2)    //»­ÊúÏß
 	{
 			for(i=0;i<(y2-y1);i++)
@@ -459,3 +462,6 @@ void OLED_Init(void)
 	OLED_WR_Byte(0xAF,OLED_CMD);
 	OLED_Clear();
 }
+
+
+

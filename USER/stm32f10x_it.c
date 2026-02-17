@@ -3,6 +3,10 @@
 #include "stm32f10x_it.h"
 #include "key.h"
 #include "usart.h"
+#include "delay.h" 
+
+
+
 
 // --- TIM3 中断：只负责扫描按键，然后设置 key_val ---
 void TIM3_IRQHandler(void) {
@@ -38,5 +42,25 @@ void UsageFault_Handler(void) { while (1) {} }
 void SVC_Handler(void) {}
 void DebugMon_Handler(void) {}
 void PendSV_Handler(void) {}
-void SysTick_Handler(void) {}
-void USART1_IRQHandler(void) {} // WiFi 串口暂时不用中断
+	
+	
+
+
+// --- 新增：实现 USART1 的中断服务函数 ---
+void USART1_IRQHandler(void)
+{
+    u8 res;
+    if(USART_GetITStatus(USART1, USART_IT_RXNE) != RESET)
+    {
+        res = USART_ReceiveData(USART1);
+        
+        // 如果缓冲区没满，就把数据放进去
+        if (USART1_RxCounter < RX1_BUFFER_SIZE)
+        {
+            USART1_RxBuffer[USART1_RxCounter++] = res;
+        }
+        // 注意：我们不再在这里设置 ReceiveOK 标志
+        // 而是通过 SysTick 的超时来判断一帧结束
+    }
+}
+
